@@ -1,0 +1,55 @@
+body{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.6)), url("bg.jpg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    
+}
+/* BANNER - NỀN */
+.banner {
+    height: 500px;
+}
+
+/* BANNER - CHỮ */
+.banner h1 {
+    color: white;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    text-shadow: 3px 3px 5px black;
+}
+
+.banner p {
+    font-style: italic;
+    font-weight: 300;
+    text-align: center;
+    color: white;
+}
+
+/* PHẦN NỘI DUNG */
+.content {
+    background: linear-gradient(to right, white, lightblue);
+    border-radius: 10px;
+}
+
+/* TIÊU ĐỀ */
+.content h2 {
+    text-decoration: underline;
+    text-decoration-color: red;
+}
+
+/* ĐOẠN GIỚI THIỆU */
+.content p:not(.note) {
+    line-height: 1.8;
+    text-align: justify;
+    text-indent: 30px;
+    word-spacing: 5px;
+}
+
+/* DÒNG LƯU Ý */
+.content p.note {
+    background: lightyellow;
+    color: brown;
+    font-weight: bold;
+}
