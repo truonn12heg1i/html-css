@@ -1,0 +1,78 @@
+/* LINK */
+nav a {
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+}
+
+nav a:hover {
+    color: white;
+    background: green;
+}
+
+nav a:first-child {
+    font-weight: bold;
+}
+
+nav a:last-child {
+    color: red;
+}
+
+nav a:not(:last-child)::after {
+    content: " |";
+}
+
+
+/* DANH SÁCH */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    padding: 8px;
+}
+
+li:nth-child(odd) {
+    background: #eee;
+}
+
+li:nth-child(even) {
+    background: white;
+}
+
+li:nth-child(3) {
+    color: blue;
+    font-weight: bold;
+}
+
+li::before {
+    content: "✔ ";
+}
+
+li:hover {
+    font-style: italic;
+}
+
+
+/* ĐOẠN VĂN */
+p::first-letter {
+    font-size: 300%;
+    color: red;
+}
+
+p::first-line {
+    text-transform: uppercase;
+}
+
+
+/* TÌM KIẾM */
+input::placeholder {
+    color: lightgray;
+    font-style: italic;
+}
+
+input:focus {
+    outline: none;
+    border: 1px solid blue;
+}
